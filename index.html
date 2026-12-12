@@ -479,6 +479,13 @@
         .stat-tile .st-num{ font-size:23px; }
         .group-name{ flex-basis:82px; font-size:13px; }
         .admin-card{ padding:16px 14px; }
+        /* 14 date labels don't fit side by side on a phone, so stagger
+           alternate labels onto a second row instead of overlapping.
+           The label box is the same height for every column, so the
+           bars keep a shared baseline. */
+        .daybars{ height:108px; gap:3px; }
+        .daybars .db span{ display:block; height:30px; }
+        .daybars .db:nth-child(even) span{ padding-top:16px; }
       }
     </style>
     <script>
